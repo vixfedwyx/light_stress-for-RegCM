@@ -1,0 +1,1 @@
+The content includes the following parts: 1. Some code from RegCM-CLM4.5. 2. The corresponding modified code. 3. The nonlinear Granger test procedure. 4. The climatological means of some variable output results before and after the modification of RegCM-CLM-CN.
